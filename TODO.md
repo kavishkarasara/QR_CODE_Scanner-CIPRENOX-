@@ -1,0 +1,2 @@
+- [x] Modify scanner_screen.dart: Fill background with solid color and stop scanning after one detection
+- [x] Modify result_screen.dart: Remove Copy Result and Share buttons, add Register button
